@@ -21,7 +21,7 @@ Expressão regular = /\D+/g
 
 const cpf = new Object();
 
-cpf.cpfString = '055.064.246-36';
+cpf.cpfString = '055.064.246-39';
 //Retorna uma string com cpf sem os caracteres especiais
 cpf.cpfSemCaracteresEsp = function(){
     const cpfLimpo = this.cpfString.replace(/\D+/g,'');
