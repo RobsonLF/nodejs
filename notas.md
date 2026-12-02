@@ -1,5 +1,3 @@
-
-
 # Configurações do NPM
 
 1. Iniciar o npm dentro da pasta do projeto
@@ -65,12 +63,21 @@
       npm start
       ```
 
-
 # Estrutura de pastas
 
 ```Shell
 PastaProjeto
+|_frontend
+|  |_assets
+|  |  |_css
+|  |  |  |_style.css  
+|  |  |_img
+|  |_main.js
 |_public
+|  |_assets
+|  |  |_js
+|  |  |  |_bundle.js
+|  |  |  |_bundle.js.map
 |_src
 |  |_controllers
 |  |  |_ArquivosControllers.js
@@ -83,3 +90,15 @@ PastaProjeto
 |_routes.js
 |_server.js
 ```
+
+## Depois de organizar a pasta do projeto
+
+1. Add as dependencias no arquivo package.json
+2. Instala as dependencias
+   1. ```Shell
+      npm install
+      ```
+3. Inicia o nodemon
+   1. ```Shell
+      npm start
+      ```
